@@ -1,4 +1,4 @@
-THIS README FILE IS A WORK IN PROGRESS! I suggest checking the pdf file and the bibliographic references for a better understanding of the code.
+THIS README FILE IS A WORK IN PROGRESS! I suggest checking the final_project.pdf file and the bibliographic references for a better understanding of the code.
 
 # class active():
     `def __init__(self,X=[],y=[],X_=[],y_=[],method='random',density_method='none',sparse=False):`
